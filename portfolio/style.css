@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f2f2f2;
+    font-family: sans-serif;
+}
+
+h1 {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.slider-container {
+    width: 800px;
+    height: 450px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+.slides {
+    width: 400%; /* 4 slides = 400% width */
+    height: 100%;
+    display: flex;
+}
+
+.slide {
+    width: 25%;
+    transition: 0.6s ease-in-out;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Hide Radio Buttons */
+input[name="slider"] {
+    display: none;
+}
+
+/* Slide Logic */
+#slide1:checked ~ .slides .s1 {
+    margin-left: 0;
+}
+
+#slide2:checked ~ .slides .s1 {
+    margin-left: -25%;
+}
+
+#slide3:checked ~ .slides .s1 {
+    margin-left: -50%;
+}
+
+#slide4:checked ~ .slides .s1 {
+    margin-left: -75%;
+}
+
+/* Navigation Dots Styling */
+.navigation-manual {
+    position: absolute;
+    width: 100%;
+    bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.manual-btn {
+    border: 2px solid #fff;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.4s;
+    margin: 0 10px;
+}
+
+.manual-btn:hover {
+    background: #fff;
+}
+
+/* Change color of dot when active */
+#slide1:checked ~ .navigation-manual label[for="slide1"],
+#slide2:checked ~ .navigation-manual label[for="slide2"],
+#slide3:checked ~ .navigation-manual label[for="slide3"],
+#slide4:checked ~ .navigation-manual label[for="slide4"] {
+    background: #fff;
+}

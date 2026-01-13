@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern CSS Image Slider</title>
+	
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<center><H1>Lindsay Toms Photography</H1></center>
+
+    <div class="slider-container">
+        <input type="radio" name="slider" id="slide1" checked>
+        <input type="radio" name="slider" id="slide2">
+        <input type="radio" name="slider" id="slide3">
+        <input type="radio" name="slider" id="slide4">
+
+        <div class="slides">
+            <div class="slide s1">
+                <img src="https://live.staticflickr.com/65535/48999185132_f67e759660_w.jpg" alt="Mountain">
+            </div>
+            <div class="slide">
+                <img src="https://live.staticflickr.com/65535/48131379952_d82bae200a_z.jpg" alt="Desktop">
+            </div>
+            <div class="slide">
+                <img src="https://live.staticflickr.com/65535/48131336313_973b1b5217_z.jpg" alt="Forest">
+            </div>
+            <div class="slide">
+                <img src="https://live.staticflickr.com/4263/35364448510_bda132e4fd_z.jpg" alt="City">
+            </div>
+        </div>
+
+        <div class="navigation-manual">
+            <label for="slide1" class="manual-btn"></label>
+            <label for="slide2" class="manual-btn"></label>
+            <label for="slide3" class="manual-btn"></label>
+            <label for="slide4" class="manual-btn"></label>
+        </div>
+    </div>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyDC2l-Ez7efC9M1aWu2FCDVXJlDDfL_84U",
+    authDomain: "photoportfolio-4784c.firebaseapp.com",
+    projectId: "photoportfolio-4784c",
+    storageBucket: "photoportfolio-4784c.firebasestorage.app",
+    messagingSenderId: "804502614440",
+    appId: "1:804502614440:web:9092bd98073c8e3467ad9d"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+</body
+  <head>
+    <title>reCAPTCHA demo: Simple page</title>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+  </head>
+  <body>
+    <form action="?" method="POST">
+      <div class="g-recaptcha" data-sitekey="6Lf7eUksAAAAAMLV43YlA5w8BCHX8PO3cWEwtDd1"></div>
+      <br/>
+      <input type="submit" value="Submit">
+    </form>
+  </body>
+
+</html>
